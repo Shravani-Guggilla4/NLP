@@ -1,0 +1,7 @@
+ipykernel
+nltk
+seaborn
+numpy
+pandas
+matplotlib
+streamlit
